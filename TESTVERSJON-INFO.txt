@@ -1,0 +1,19 @@
+TANGOSØRLANDET – TESTVERSJON
+
+Dette er en separat testkopi. Originalarkivene er ikke endret.
+Nettsidefiler er hentet fra prosjektarkivet, og mediefiler fra assets.zip.
+Git-historikken (.git) er utelatt for å gjøre testpakken mindre.
+
+Opprydding:
+- Identiske mediefiler er sammenlignet med SHA-256.
+- Ubrukte eksakte kopier i assets/ roten er fjernet når tilsvarende fil finnes i assets/images/.
+- Filer som nettsiden refererer til er beholdt.
+- Ulike størrelser, utsnitt og formater er beholdt.
+- Alle videoer er beholdt.
+
+Antall mediefiler i assets: 604
+Filtyper: uten filtype: 2, .jpg: 581, .md: 1, .mp4: 8, .png: 10, .txt: 2
+Fjernet eksakte duplikatkopier: 588
+
+Test lokalt: åpne mappen i VS Code og bruk Live Server på index.html.
+Ikke last opp testversjonen til hovednettstedet før den er kontrollert.
