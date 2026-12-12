@@ -1,0 +1,18 @@
+TANGOSØRLANDET – IDEBANKBILDER
+
+Legg nye JPG-, JPEG-, PNG-, WEBP- eller GIF-bilder direkte i denne mappen:
+assets/idebank/
+
+Deretter:
+1. Lagre bildene i mappen.
+2. Commit/push endringene til GitHub-repoet osindreo/tango-sorlandet på branch main.
+3. Nettsiden henter automatisk bildelisten fra GitHub og blander de nye bildene
+   med den eksisterende idebanken. Du trenger ikke redigere index.html eller
+   oppdatere noen bildefil-liste.
+
+Merk:
+- Nye bilder vises etter at de er pushet og nettsiden er oppdatert.
+- Idebanken viser tre tilfeldig valgte bilder om gangen.
+- Nettleseren husker nylig viste bilder for å gi variasjon.
+- Funksjonen bruker GitHubs offentlige Contents API. Hvis API-et midlertidig
+  ikke er tilgjengelig, vises fortsatt den eksisterende bildesamlingen.
