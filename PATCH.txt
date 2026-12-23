@@ -1,1 +1,5 @@
 V102: Rettet timingfeil i JavaScript som gjorde at klikk pa profilbildet ikke apnet forstorringsvinduet. Assets-mappen og bildefilen er uendret.
+
+V104: Idebanken bruker kun assets/idebank/. Eldre hardkodede bilder fra assets/images/ er fjernet fra idebankens bildekilde. Lagt til tomme mapper med veiledning for idebankbilder og eventuell video.
+
+V105: Tango Radio Berlin erstattet med Radio CAFF og direkte Radio.co MP3-strøm. Argentine Tango Radio og øvrig nettside beholdt.

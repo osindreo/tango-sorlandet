@@ -1,1 +1,1 @@
-v102 - profilbild alltid synlig; forstorringsfunksjon initialiseres etter DOM er lastet.
+v105 - Radio CAFF erstatter Tango Radio Berlin. Direkte MP3-strøm: https://streams.radio.co/s6b80bc417/listen. Argentine Tango Radio beholdt. Idebanken bruker utelukkende assets/idebank/.

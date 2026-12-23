@@ -1,0 +1,1 @@
+Legg idebankens bilder i denne mappen (JPG, PNG, WEBP eller GIF). Bildene blir automatisk funnet av nettsiden etter at mappen og filene er pushet til GitHub main.

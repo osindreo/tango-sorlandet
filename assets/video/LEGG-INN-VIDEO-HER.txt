@@ -1,0 +1,1 @@
+Valgfri mappe for fremtidige videofiler. Denne versjonen spiller ikke av videoer fra denne mappen ennå.

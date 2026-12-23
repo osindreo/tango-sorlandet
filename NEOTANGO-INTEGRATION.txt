@@ -1,11 +1,15 @@
-Neotango Radio integration
+RADIO-INTEGRATION – TANGO SØRLANDET
 
-The home page now includes the AzuraCast public embed for the Neotango station:
-https://radio.neotango.it/public/mus/embed?theme=dark
+Neotango Radio er erstattet med Tango Radio Berlin.
 
-Fallback link (opens the station public page):
-https://radio.neotango.it/public/mus
+Innebygd direktestrøm (HTML5 audio):
+https://stream.laut.fm/tango
 
-The embed uses the station's public player rather than a guessed direct audio mount. Playback requires the visitor to press Play. If the station owner disables embedding or the browser blocks the frame, the fallback link remains available.
+Radiostasjon:
+https://laut.fm/tango
 
-The existing Argentine Tango Radio player has been retained.
+Stasjonens egen nettside:
+https://tango-radio-berlin.de/
+
+Spilleren starter først når besøkende trykker Play. Den eksisterende
+Argentine Tango Radio-spilleren er beholdt.

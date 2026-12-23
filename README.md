@@ -18,3 +18,19 @@ Denne ZIP-filen inneholder nettsidefiler, ikke mediebiblioteket. Den opplastede 
 2. Kopier inn `index.html`, `style.css`, `script.js`, `lang.js`, `CNAME`, `robots.txt` og `sitemap.xml`.
 3. Behold `assets/`-mappen og eventuelle øvrige filer du bruker.
 4. Test på mobil og PC før du publiserer.
+
+
+## Versjon 104 – idebank
+- Idebanken viser kun bilder fra `assets/idebank/`.
+- Eldre bilder i `assets/images/` blandes ikke lenger inn.
+- Legg nye JPG-, PNG-, WEBP- eller GIF-bilder i `assets/idebank/` og push til GitHub.
+- Mappen leses via GitHub Contents API fra `main`-grenen.
+- Video kan legges i `assets/video/` senere; denne versjonen endrer ikke videofunksjonalitet.
+
+
+## Versjon 105 – Radio CAFF
+- Tango Radio Berlin er erstattet med Radio CAFF.
+- Direkte lydstrøm fra Radio.co: `https://streams.radio.co/s6b80bc417/listen`.
+- Argentine Tango Radio er beholdt som før.
+- Radio CAFF beskriver sin profil som tango fra det 21. århundret, med samtidsartister og kulturinnslag.
+- En uavhengig stasjonsomtale oppgir at sendingen går uten reklamepauser; dette er ikke en formell garanti fra stasjonen.
