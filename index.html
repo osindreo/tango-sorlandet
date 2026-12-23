@@ -706,29 +706,22 @@ Nettleseren din støtter ikke lydavspilling.
 <script src="lang.js"></script>
 <script src="script.js"></script>
 <script>
-// Idebank-bildene vises av den personlige rotasjonslogikken nedenfor.
-</script>
-<script>
+// Idebanken leser en lokal manifestfil. Fungerer både i Live Server og GitHub Pages.
 (async function(){
-  // Idebanken bruker utelukkende bilder som legges i assets/idebank/.
-  // GitHub API leser filnavnene fra den offentlige prosjektmappen.
-  const API_URL = 'https://api.github.com/repos/osindreo/tango-sorlandet/contents/assets/idebank?ref=main';
-  const STORAGE_KEY = 'tangoSorlandet_idebank_seen_v5';
+  const MANIFEST_URL = 'assets/idebank/manifest.json';
+  const STORAGE_KEY = 'tangoSorlandet_idebank_seen_v6';
   const MAX_HISTORY = 40;
   const DISPLAY_COUNT = 3;
   const stream = document.getElementById('ideaStream');
   if (!stream) return;
 
   try {
-    const response = await fetch(API_URL, {
-      headers: { 'Accept': 'application/vnd.github+json' },
-      cache: 'no-store'
-    });
-    if (!response.ok) throw new Error('Kunne ikke hente idebankmappen');
+    const response = await fetch(MANIFEST_URL, { cache: 'no-store' });
+    if (!response.ok) throw new Error('Kunne ikke hente idebankens bildeliste');
     const files = await response.json();
     const allImages = files
-      .filter(file => file.type === 'file' && /\\.(jpe?g|png|webp|gif)$/i.test(file.name))
-      .map(file => 'assets/idebank/' + encodeURIComponent(file.name));
+      .filter(name => typeof name === 'string' && /\.(jpe?g|png|webp|gif)$/i.test(name))
+      .map(name => 'assets/idebank/' + encodeURIComponent(name));
 
     if (!allImages.length) {
       stream.innerHTML = '<p class="idea-empty">Idebanken fylles med nye bilder. Kom gjerne tilbake snart!</p>';
@@ -747,12 +740,10 @@ Nettleseren din støtter ikke lydavspilling.
       candidates = allImages.filter(src => !protectedRecent.has(src));
       if (candidates.length < DISPLAY_COUNT) candidates = [...allImages];
     }
-
     for (let i = candidates.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
     }
-
     const selected = candidates.slice(0, DISPLAY_COUNT);
     selected.forEach(src => {
       const figure = document.createElement('figure');
@@ -764,11 +755,11 @@ Nettleseren din støtter ikke lydavspilling.
       figure.appendChild(img);
       stream.appendChild(figure);
     });
-
     history = [...history, ...selected].slice(-MAX_HISTORY);
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(history)); } catch (error) {}
   } catch (error) {
-    stream.innerHTML = '<p class="idea-empty">Idebanken kunne ikke lastes akkurat nå. Prøv igjen senere.</p>';
+    stream.innerHTML = '<p class="idea-empty">Idebanken kunne ikke lastes. Kontroller at assets/idebank/manifest.json og bildene ligger på plass.</p>';
+    console.error('Idebank:', error);
   }
 })();
 </script>

@@ -1,0 +1,5 @@
+IDEbank – legg nye bilder direkte i denne mappen: assets/idebank/
+
+Nettsiden leser filnavn fra manifest.json. Når du legger til eller fjerner bilder,
+må manifest.json oppdateres med filnavnene (kun JPG/JPEG/PNG/WEBP/GIF).
+De 52 bildene som fulgte med prosjektet er allerede registrert.

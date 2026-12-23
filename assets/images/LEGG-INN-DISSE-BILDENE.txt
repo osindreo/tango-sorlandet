@@ -1,0 +1,13 @@
+MANGLENDE BILDER – LEGG DEM I DENNE MAPPEN
+
+Denne mappen er: assets/images/
+
+Nettsiden forventer disse tre bildefilene, som ikke fulgte med ZIP-filen:
+1. student-invitasjon-tango.png
+2. tango-vinbaren-pa-molla.jpg
+3. vinbaren.jpg  (brukes som videoplakat/thumbnail)
+
+Legg bildene direkte i assets/images/ – ikke i en undermappe.
+Behold filnavnene nøyaktig som over, ellers finner ikke nettsiden dem.
+
+Profilbildet profilering-tango-sorlandet.png er allerede kopiert hit.
